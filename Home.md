@@ -27,6 +27,8 @@
 * Collections start
 > Week 4 - February 28:
 * Exceptions (Throw/Catch)
+* FileProcessor
+* Data streams
 > Week 4 - February 29: 
 
 
