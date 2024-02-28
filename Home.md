@@ -1,7 +1,7 @@
 **Welcome to the Vanier-2024 Object-Oriented Programming (420-202) wiki!**
 # Topics by week
 > Week 1 - February 7:
-* Class inheritance
+* [Class inheritance](https://github.com/ComradeMark/Vanier-2024/wiki/Class-inheritance)
 * Parent/Child classes
 > Week 1 - February 8: 
 * Method overloading
