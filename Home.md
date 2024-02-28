@@ -26,7 +26,7 @@
 * Lists
 * Collections start
 > Week 4 - February 28:
-* Exceptions (Throw/Catch)
+* [Exceptions (Throw/Catch)](https://github.com/ComradeMark/Vanier-2024/wiki/Exceptions) 
 * FileProcessor
 * Data streams
 > Week 4 - February 29: 
