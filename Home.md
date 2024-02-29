@@ -30,7 +30,7 @@
 * FileProcessor
 * Data streams
 > Week 4 - February 29: 
-
+* [Throw/Throws (continued)](https://github.com/ComradeMark/Vanier-2024/wiki/Exceptions)
 
 
 
