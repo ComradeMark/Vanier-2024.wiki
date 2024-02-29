@@ -59,7 +59,7 @@ _Output:_
 **Custom exception messages using throw**
 * A custom exception message may be passed by declaring the type of expected exception. 
 
-* Catch blocks must be ordered from the most specific to the most general i.e. Catch for ArithmeticException must come before catch for Exception.
+* Catch blocks must be ordered from the most specific to the most general i.e. Catch for ArithmeticException must come before catch for Exception (see [useful charts](https://github.com/ComradeMark/Vanier-2024/wiki/Useful-charts)).
 
         //Nested try catch
 
@@ -81,5 +81,7 @@ _Output:_
             return dividend / divisor;
         }
         }
+
+
 
 
