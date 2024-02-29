@@ -38,4 +38,48 @@ _Output:_
         //remaining code of program
         System.out.println("Remaining code...");
 
+**Using a _finally_ block**
+* A "finally" block is executed regardless of an exception occurring or not
+
+            try {
+            int data = 25 / 0;
+            System.out.println(data);
+
+        } catch (ArithmeticException e) {
+            System.out.println(e);
+        } finally {
+            System.out.println("Finally block always executed");
+        }
+        System.out.println("Remaining code");}`
+
+
+
+* A finally block can be used to execute closing a connection or a stream after accessing a port
+
+**Custom exception messages using throw**
+* A custom exception message may be passed by declaring the type of expected exception. 
+
+* Catch blocks must be ordered from the most specific to the most general i.e. Catch for ArithmeticException must come before catch for Exception.
+
+        //Nested try catch
+
+        try {
+            int result = divide(10, 0);
+            System.out.println("Result " + result);
+        } catch (ArithmeticException e) {
+            System.out.println("Arithmetic exception captured: " + e.getMessage()); //Passing our custom error message
+
+        }
+        System.out.println("Program continued after throw catching");
+
+        }
+
+        public static int divide(int dividend, int divisor) {
+        if (divisor == 0) {
+            throw new ArithmeticException("Cannot divide by zero dumbass!");
+        } else {
+            return dividend / divisor;
+        }
+        }
+
 
