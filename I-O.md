@@ -19,6 +19,7 @@ _2. System.in standard input_
 _3. System.err standard error_
 
 ## I/O Streams
+See [useful charts](https://github.com/ComradeMark/Vanier-2024/wiki/Useful-charts)
 
 Byte streams handle I/O of raw binary data
 
