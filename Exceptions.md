@@ -100,9 +100,9 @@ _Output:_
 
         Exception in thread "main" java.lang.ArithmeticException: Not of age
 
-* _Throw _keyword is used to explicitly throw an exception from within a block of code or a method. 
-* _Throw _keyword can only throw a single exception at a time.
-* _Throw_: We are allowed to throw only one exception at a time i.e. we cannot throw multiple exceptions
-* _Throws _keyword is used in the method signature to declare the exceptions that a method can potentially throw. 
-* _Throws_: We can declare multiple exceptions using throws keyword that can be thrown by the method
+* Throw keyword is used to explicitly throw an exception from within a block of code or a method. 
+* Throw keyword can only throw a single exception at a time.
+* Throw: We are allowed to throw only one exception at a time i.e. we cannot throw multiple exceptions
+* Throws keyword is used in the method signature to declare the exceptions that a method can potentially throw. 
+* Throws: We can declare multiple exceptions using throws keyword that can be thrown by the method
 
