@@ -23,11 +23,7 @@ _Output:_
 
 **Using a try - catch methodology**
 
-        package Feb28;
-
-        public class ExceptionDemo2 {
-        public static void main(String[] args) {
-
+       
         //Case 1:
         try {
             //code that may raise exception
